@@ -1,6 +1,6 @@
 # Lumen
 
-Workbench desktop Aljabar Linier dengan perhitungan eksak, derivasi bertahap, dan viewport 3D. Spesifikasi utama: [PRD.md](PRD.md). Bahasa antarmuka: Indonesia.
+Workbench desktop Aljabar Linier. Bahasa antarmuka: Indonesia.
 
 ## Menjalankan
 
