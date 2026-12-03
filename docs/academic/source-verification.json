@@ -1,0 +1,36 @@
+﻿{
+    "originalFilesRedistributed":  false,
+    "pdf":  {
+                "path":  "E:\\Download\\Aljabar Linier dan Matriks Week 1-15.pdf",
+                "bytes":  18650057,
+                "sha256":  "91089c9a3ba972cfabaee4d832424621ff1a04d97e830cb335739e679ea0849b",
+                "pages":  317,
+                "metadata":  {
+
+                             }
+            },
+    "numbering":  "1-based physical PDF page order",
+    "courseTestCount":  8,
+    "prototype":  {
+                      "path":  "E:\\Download\\forma-3d.html",
+                      "sha256":  "129b1bfc60f3c5c9ea6d5e784e45fdcec774f705abee0e78b113a1d3e848ad4f",
+                      "bytes":  50191
+                  },
+    "date":  "2026-12-03",
+    "visualPagesChecked":  [
+                               5,
+                               214,
+                               215,
+                               216,
+                               259,
+                               267,
+                               268,
+                               270,
+                               271,
+                               279,
+                               280,
+                               284,
+                               285,
+                               286
+                           ]
+}

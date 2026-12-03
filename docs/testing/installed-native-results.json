@@ -1,0 +1,27 @@
+{
+  "executable": "D:\\Project Code\\Lumen\\test-results\\installer-024318b55f524f2ea9aa3241f4308037\\lumen.exe",
+  "executableSha256": "2a3276545abe3d551b807458d7a3f28f3218b0e0af014ac41cef0a6a20071376",
+  "checks": [
+    "Native window and WebGL viewport loaded from bundled assets",
+    "Exactly six modules available in WebView2",
+    "Matrix preset and manual playback work in native WebView2",
+    "Native save dialog wrote schema v1 with exact matrix input",
+    "Native open dialog reconstructed saved project",
+    "Native OBJ dialog and bundled module worker imported a rational mesh",
+    "Native PNG export dialog wrote a valid PNG",
+    "No external runtime resources in resource timing entries",
+    "Native window close protects unsaved changes and cancellation preserves the workspace",
+    "Saving from the native close guard preserves exact changes before the process exits"
+  ],
+  "errors": [],
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "devicePixelRatio": 1.25,
+    "viewport": [
+      1440,
+      844
+    ],
+    "resourceOrigin": "http://tauri.localhost"
+  },
+  "driverLog": ""
+}

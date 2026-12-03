@@ -1,0 +1,3542 @@
+{
+  "executable": "D:\\Project Code\\Lumen\\src-tauri\\target\\release\\lumen.exe",
+  "executableSha256": "4b458fec001e1f35f58d5c9e42fd21b8d7a6f3ba8623f4a5333180766c8c1a02",
+  "method": "Native WebView2. WebGL clear timestamps measure rendered frames; wrappers track allocations made after instrumentation. A fixed 1920×1080 CSS canvas is clipped by the host window. Process memory includes the test Lumen PID and its descendants; shared runtime processes outside this tree are excluded.",
+  "scenarios": {
+    "classroomMemory": {
+      "elapsedSeconds": 4,
+      "workingSetMiB": 514.1171875,
+      "privateMiB": 476.6796875,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 26578944,
+          "privateBytes": 6062080
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 109707264,
+          "privateBytes": 32591872
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 13799424,
+          "privateBytes": 2744320
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 13189120,
+          "privateBytes": 2072576
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 97148928,
+          "privateBytes": 314613760
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 40628224,
+          "privateBytes": 12349440
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 23953408,
+          "privateBytes": 7786496
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 150056960,
+          "privateBytes": 89403392
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 64028672,
+          "privateBytes": 32210944
+        }
+      ]
+    },
+    "classroom": {
+      "drawingBuffer": [
+        2400,
+        1350
+      ],
+      "labels": 11,
+      "elapsedMs": 31357,
+      "renderedFrames": 4471,
+      "medianFrameMs": 6.900000002235174,
+      "p95FrameMs": 7.100000001490116,
+      "medianFps": 144.92753618493649
+    },
+    "idle": {
+      "seconds": 5,
+      "renderedFrames": 0
+    },
+    "importedMemory": {
+      "elapsedSeconds": 54,
+      "workingSetMiB": 623.73046875,
+      "privateMiB": 500.0078125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 65417216,
+          "privateBytes": 14667776
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 119947264,
+          "privateBytes": 37855232
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 22700032,
+          "privateBytes": 3698688
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15704064,
+          "privateBytes": 2543616
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 108343296,
+          "privateBytes": 288210944
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 40730624,
+          "privateBytes": 12271616
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24059904,
+          "privateBytes": 7790592
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 187568128,
+          "privateBytes": 121036800
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 69558272,
+          "privateBytes": 36220928
+        }
+      ]
+    },
+    "imported10000Triangles": {
+      "drawingBuffer": [
+        2400,
+        1350
+      ],
+      "labels": 23,
+      "elapsedMs": 31678,
+      "renderedFrames": 4516,
+      "medianFrameMs": 6.900000002235174,
+      "p95FrameMs": 7.199999999254942,
+      "medianFps": 144.92753618493649
+    },
+    "soak": {
+      "requestedSeconds": 1800,
+      "samples": [
+        {
+          "cycle": 0,
+          "elapsedSeconds": 4,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 142335,
+          "frames": 4705,
+          "errors": []
+        },
+        {
+          "cycle": 5,
+          "elapsedSeconds": 22,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 145784,
+          "frames": 5538,
+          "errors": []
+        },
+        {
+          "cycle": 10,
+          "elapsedSeconds": 40,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 149548,
+          "frames": 6368,
+          "errors": []
+        },
+        {
+          "cycle": 15,
+          "elapsedSeconds": 58,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 152945,
+          "frames": 7199,
+          "errors": []
+        },
+        {
+          "cycle": 20,
+          "elapsedSeconds": 77,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 156563,
+          "frames": 8030,
+          "errors": []
+        },
+        {
+          "cycle": 25,
+          "elapsedSeconds": 95,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 160267,
+          "frames": 8860,
+          "errors": []
+        },
+        {
+          "cycle": 30,
+          "elapsedSeconds": 113,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 163667,
+          "frames": 9692,
+          "errors": []
+        },
+        {
+          "cycle": 35,
+          "elapsedSeconds": 132,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 167366,
+          "frames": 10522,
+          "errors": []
+        },
+        {
+          "cycle": 40,
+          "elapsedSeconds": 150,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 170893,
+          "frames": 11353,
+          "errors": []
+        },
+        {
+          "cycle": 45,
+          "elapsedSeconds": 168,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 174442,
+          "frames": 12185,
+          "errors": []
+        },
+        {
+          "cycle": 50,
+          "elapsedSeconds": 186,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 178012,
+          "frames": 13012,
+          "errors": []
+        },
+        {
+          "cycle": 55,
+          "elapsedSeconds": 212,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 181641,
+          "frames": 13849,
+          "errors": []
+        },
+        {
+          "cycle": 60,
+          "elapsedSeconds": 242,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 185221,
+          "frames": 14700,
+          "errors": []
+        },
+        {
+          "cycle": 65,
+          "elapsedSeconds": 272,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 189035,
+          "frames": 15543,
+          "errors": []
+        },
+        {
+          "cycle": 70,
+          "elapsedSeconds": 296,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 192614,
+          "frames": 16418,
+          "errors": []
+        },
+        {
+          "cycle": 75,
+          "elapsedSeconds": 320,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 196269,
+          "frames": 17255,
+          "errors": []
+        },
+        {
+          "cycle": 80,
+          "elapsedSeconds": 343,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 199985,
+          "frames": 18089,
+          "errors": []
+        },
+        {
+          "cycle": 85,
+          "elapsedSeconds": 361,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 203372,
+          "frames": 18918,
+          "errors": []
+        },
+        {
+          "cycle": 90,
+          "elapsedSeconds": 380,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 207070,
+          "frames": 19748,
+          "errors": []
+        },
+        {
+          "cycle": 95,
+          "elapsedSeconds": 398,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 210616,
+          "frames": 20580,
+          "errors": []
+        },
+        {
+          "cycle": 100,
+          "elapsedSeconds": 416,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 214148,
+          "frames": 21409,
+          "errors": []
+        },
+        {
+          "cycle": 105,
+          "elapsedSeconds": 434,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 217723,
+          "frames": 22238,
+          "errors": []
+        },
+        {
+          "cycle": 110,
+          "elapsedSeconds": 453,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 221355,
+          "frames": 23071,
+          "errors": []
+        },
+        {
+          "cycle": 115,
+          "elapsedSeconds": 472,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 224805,
+          "frames": 23903,
+          "errors": []
+        },
+        {
+          "cycle": 120,
+          "elapsedSeconds": 490,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 228573,
+          "frames": 24733,
+          "errors": []
+        },
+        {
+          "cycle": 125,
+          "elapsedSeconds": 509,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 231954,
+          "frames": 25561,
+          "errors": []
+        },
+        {
+          "cycle": 130,
+          "elapsedSeconds": 527,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 235549,
+          "frames": 26387,
+          "errors": []
+        },
+        {
+          "cycle": 135,
+          "elapsedSeconds": 545,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 239234,
+          "frames": 27215,
+          "errors": []
+        },
+        {
+          "cycle": 140,
+          "elapsedSeconds": 563,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 242636,
+          "frames": 28048,
+          "errors": []
+        },
+        {
+          "cycle": 145,
+          "elapsedSeconds": 581,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 246327,
+          "frames": 28877,
+          "errors": []
+        },
+        {
+          "cycle": 150,
+          "elapsedSeconds": 598,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 249883,
+          "frames": 29710,
+          "errors": []
+        },
+        {
+          "cycle": 155,
+          "elapsedSeconds": 616,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 253434,
+          "frames": 30540,
+          "errors": []
+        },
+        {
+          "cycle": 160,
+          "elapsedSeconds": 634,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 257020,
+          "frames": 31369,
+          "errors": []
+        },
+        {
+          "cycle": 165,
+          "elapsedSeconds": 651,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 260641,
+          "frames": 32199,
+          "errors": []
+        },
+        {
+          "cycle": 170,
+          "elapsedSeconds": 669,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 264105,
+          "frames": 33032,
+          "errors": []
+        },
+        {
+          "cycle": 175,
+          "elapsedSeconds": 686,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 267872,
+          "frames": 33861,
+          "errors": []
+        },
+        {
+          "cycle": 180,
+          "elapsedSeconds": 704,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 272334,
+          "frames": 34781,
+          "errors": []
+        },
+        {
+          "cycle": 185,
+          "elapsedSeconds": 721,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 275785,
+          "frames": 35610,
+          "errors": []
+        },
+        {
+          "cycle": 190,
+          "elapsedSeconds": 739,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 279187,
+          "frames": 36440,
+          "errors": []
+        },
+        {
+          "cycle": 195,
+          "elapsedSeconds": 756,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 282697,
+          "frames": 37272,
+          "errors": []
+        },
+        {
+          "cycle": 200,
+          "elapsedSeconds": 774,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 286188,
+          "frames": 38103,
+          "errors": []
+        },
+        {
+          "cycle": 205,
+          "elapsedSeconds": 791,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 289549,
+          "frames": 38936,
+          "errors": []
+        },
+        {
+          "cycle": 210,
+          "elapsedSeconds": 808,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 293180,
+          "frames": 39766,
+          "errors": []
+        },
+        {
+          "cycle": 215,
+          "elapsedSeconds": 826,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 296480,
+          "frames": 40594,
+          "errors": []
+        },
+        {
+          "cycle": 220,
+          "elapsedSeconds": 843,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 299968,
+          "frames": 41423,
+          "errors": []
+        },
+        {
+          "cycle": 225,
+          "elapsedSeconds": 861,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 303540,
+          "frames": 42254,
+          "errors": []
+        },
+        {
+          "cycle": 230,
+          "elapsedSeconds": 878,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 306873,
+          "frames": 43089,
+          "errors": []
+        },
+        {
+          "cycle": 235,
+          "elapsedSeconds": 896,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 310330,
+          "frames": 43902,
+          "errors": []
+        },
+        {
+          "cycle": 240,
+          "elapsedSeconds": 914,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 313830,
+          "frames": 44733,
+          "errors": []
+        },
+        {
+          "cycle": 245,
+          "elapsedSeconds": 931,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 317332,
+          "frames": 45563,
+          "errors": []
+        },
+        {
+          "cycle": 250,
+          "elapsedSeconds": 949,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 320674,
+          "frames": 46395,
+          "errors": []
+        },
+        {
+          "cycle": 255,
+          "elapsedSeconds": 966,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 324330,
+          "frames": 47228,
+          "errors": []
+        },
+        {
+          "cycle": 260,
+          "elapsedSeconds": 984,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 327647,
+          "frames": 48059,
+          "errors": []
+        },
+        {
+          "cycle": 265,
+          "elapsedSeconds": 1001,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 331124,
+          "frames": 48888,
+          "errors": []
+        },
+        {
+          "cycle": 270,
+          "elapsedSeconds": 1019,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 334710,
+          "frames": 49719,
+          "errors": []
+        },
+        {
+          "cycle": 275,
+          "elapsedSeconds": 1036,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 338230,
+          "frames": 50579,
+          "errors": []
+        },
+        {
+          "cycle": 280,
+          "elapsedSeconds": 1053,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 341838,
+          "frames": 51414,
+          "errors": []
+        },
+        {
+          "cycle": 285,
+          "elapsedSeconds": 1071,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 345289,
+          "frames": 52245,
+          "errors": []
+        },
+        {
+          "cycle": 290,
+          "elapsedSeconds": 1089,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 348708,
+          "frames": 53076,
+          "errors": []
+        },
+        {
+          "cycle": 295,
+          "elapsedSeconds": 1106,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 352208,
+          "frames": 53906,
+          "errors": []
+        },
+        {
+          "cycle": 300,
+          "elapsedSeconds": 1123,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 355718,
+          "frames": 54741,
+          "errors": []
+        },
+        {
+          "cycle": 305,
+          "elapsedSeconds": 1141,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 359067,
+          "frames": 55575,
+          "errors": []
+        },
+        {
+          "cycle": 310,
+          "elapsedSeconds": 1159,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 362722,
+          "frames": 56409,
+          "errors": []
+        },
+        {
+          "cycle": 315,
+          "elapsedSeconds": 1176,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 366067,
+          "frames": 57245,
+          "errors": []
+        },
+        {
+          "cycle": 320,
+          "elapsedSeconds": 1193,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 369553,
+          "frames": 58078,
+          "errors": []
+        },
+        {
+          "cycle": 325,
+          "elapsedSeconds": 1211,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 373151,
+          "frames": 58909,
+          "errors": []
+        },
+        {
+          "cycle": 330,
+          "elapsedSeconds": 1229,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 376455,
+          "frames": 59742,
+          "errors": []
+        },
+        {
+          "cycle": 335,
+          "elapsedSeconds": 1246,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 380026,
+          "frames": 60572,
+          "errors": []
+        },
+        {
+          "cycle": 340,
+          "elapsedSeconds": 1264,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 383481,
+          "frames": 61403,
+          "errors": []
+        },
+        {
+          "cycle": 345,
+          "elapsedSeconds": 1281,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 386899,
+          "frames": 62234,
+          "errors": []
+        },
+        {
+          "cycle": 350,
+          "elapsedSeconds": 1299,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 390395,
+          "frames": 63067,
+          "errors": []
+        },
+        {
+          "cycle": 355,
+          "elapsedSeconds": 1316,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 393890,
+          "frames": 63900,
+          "errors": []
+        },
+        {
+          "cycle": 360,
+          "elapsedSeconds": 1334,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 397236,
+          "frames": 64733,
+          "errors": []
+        },
+        {
+          "cycle": 365,
+          "elapsedSeconds": 1351,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 400863,
+          "frames": 65561,
+          "errors": []
+        },
+        {
+          "cycle": 370,
+          "elapsedSeconds": 1369,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 404189,
+          "frames": 66392,
+          "errors": []
+        },
+        {
+          "cycle": 375,
+          "elapsedSeconds": 1387,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 407675,
+          "frames": 67223,
+          "errors": []
+        },
+        {
+          "cycle": 380,
+          "elapsedSeconds": 1404,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 411282,
+          "frames": 68055,
+          "errors": []
+        },
+        {
+          "cycle": 385,
+          "elapsedSeconds": 1421,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 414580,
+          "frames": 68886,
+          "errors": []
+        },
+        {
+          "cycle": 390,
+          "elapsedSeconds": 1439,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 418156,
+          "frames": 69718,
+          "errors": []
+        },
+        {
+          "cycle": 395,
+          "elapsedSeconds": 1456,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 421588,
+          "frames": 70549,
+          "errors": []
+        },
+        {
+          "cycle": 400,
+          "elapsedSeconds": 1474,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 425002,
+          "frames": 71380,
+          "errors": []
+        },
+        {
+          "cycle": 405,
+          "elapsedSeconds": 1491,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 428497,
+          "frames": 72211,
+          "errors": []
+        },
+        {
+          "cycle": 410,
+          "elapsedSeconds": 1508,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 432011,
+          "frames": 73047,
+          "errors": []
+        },
+        {
+          "cycle": 415,
+          "elapsedSeconds": 1526,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 435350,
+          "frames": 73880,
+          "errors": []
+        },
+        {
+          "cycle": 420,
+          "elapsedSeconds": 1544,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 438994,
+          "frames": 74712,
+          "errors": []
+        },
+        {
+          "cycle": 425,
+          "elapsedSeconds": 1561,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 442312,
+          "frames": 75540,
+          "errors": []
+        },
+        {
+          "cycle": 430,
+          "elapsedSeconds": 1579,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 445809,
+          "frames": 76373,
+          "errors": []
+        },
+        {
+          "cycle": 435,
+          "elapsedSeconds": 1596,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 449411,
+          "frames": 77207,
+          "errors": []
+        },
+        {
+          "cycle": 440,
+          "elapsedSeconds": 1614,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 452705,
+          "frames": 78037,
+          "errors": []
+        },
+        {
+          "cycle": 445,
+          "elapsedSeconds": 1631,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 456288,
+          "frames": 78869,
+          "errors": []
+        },
+        {
+          "cycle": 450,
+          "elapsedSeconds": 1649,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 459744,
+          "frames": 79700,
+          "errors": []
+        },
+        {
+          "cycle": 455,
+          "elapsedSeconds": 1666,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 463156,
+          "frames": 80530,
+          "errors": []
+        },
+        {
+          "cycle": 460,
+          "elapsedSeconds": 1684,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 466673,
+          "frames": 81364,
+          "errors": []
+        },
+        {
+          "cycle": 465,
+          "elapsedSeconds": 1702,
+          "resources": {
+            "Buffer": 32,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 7,
+            "Shader": 0,
+            "VertexArray": 14
+          },
+          "draws": 470620,
+          "frames": 82257,
+          "errors": []
+        },
+        {
+          "cycle": 470,
+          "elapsedSeconds": 1720,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 474150,
+          "frames": 83104,
+          "errors": []
+        },
+        {
+          "cycle": 475,
+          "elapsedSeconds": 1738,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 477795,
+          "frames": 83933,
+          "errors": []
+        },
+        {
+          "cycle": 480,
+          "elapsedSeconds": 1755,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 481050,
+          "frames": 84761,
+          "errors": []
+        },
+        {
+          "cycle": 485,
+          "elapsedSeconds": 1773,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 484621,
+          "frames": 85592,
+          "errors": []
+        },
+        {
+          "cycle": 490,
+          "elapsedSeconds": 1791,
+          "resources": {
+            "Buffer": 11,
+            "Texture": 0,
+            "Framebuffer": 0,
+            "Renderbuffer": 0,
+            "Program": 3,
+            "Shader": 0,
+            "VertexArray": 7
+          },
+          "draws": 488152,
+          "frames": 86423,
+          "errors": []
+        }
+      ],
+      "elapsedSeconds": 1801.843,
+      "cycles": 494
+    }
+  },
+  "memory": [
+    {
+      "elapsedSeconds": 4,
+      "workingSetMiB": 686.84765625,
+      "privateMiB": 591.50390625,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64921600,
+          "privateBytes": 14061568
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123064320,
+          "privateBytes": 37941248
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16736256,
+          "privateBytes": 3362816
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15687680,
+          "privateBytes": 2506752
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 106606592,
+          "privateBytes": 318627840
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 43974656,
+          "privateBytes": 12087296
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24137728,
+          "privateBytes": 7688192
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 253218816,
+          "privateBytes": 185430016
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 71864320,
+          "privateBytes": 38531072
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 66,
+      "workingSetMiB": 713.35546875,
+      "privateMiB": 600.5,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64565248,
+          "privateBytes": 13639680
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 122109952,
+          "privateBytes": 36405248
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16658432,
+          "privateBytes": 3207168
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15683584,
+          "privateBytes": 2469888
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 110071808,
+          "privateBytes": 308019200
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44421120,
+          "privateBytes": 12394496
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24166400,
+          "privateBytes": 7692288
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 274919424,
+          "privateBytes": 204230656
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 75411456,
+          "privateBytes": 41611264
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 128,
+      "workingSetMiB": 722.0546875,
+      "privateMiB": 622.5078125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64532480,
+          "privateBytes": 13656064
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123011072,
+          "privateBytes": 37183488
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16654336,
+          "privateBytes": 3203072
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15675392,
+          "privateBytes": 2428928
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 109760512,
+          "privateBytes": 322285568
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44228608,
+          "privateBytes": 12177408
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24166400,
+          "privateBytes": 7692288
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 274911232,
+          "privateBytes": 204238848
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 84189184,
+          "privateBytes": 49881088
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 193,
+      "workingSetMiB": 727.125,
+      "privateMiB": 623.37109375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64569344,
+          "privateBytes": 13717504
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123895808,
+          "privateBytes": 37576704
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16654336,
+          "privateBytes": 3203072
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15675392,
+          "privateBytes": 2428928
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 110571520,
+          "privateBytes": 319930368
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44126208,
+          "privateBytes": 12038144
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24166400,
+          "privateBytes": 7692288
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 277102592,
+          "privateBytes": 205729792
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 85684224,
+          "privateBytes": 51335168
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 254,
+      "workingSetMiB": 732.62109375,
+      "privateMiB": 598.703125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64835584,
+          "privateBytes": 13725696
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 124407808,
+          "privateBytes": 37691392
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16797696,
+          "privateBytes": 3256320
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15818752,
+          "privateBytes": 2465792
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 109793280,
+          "privateBytes": 287182848
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44228608,
+          "privateBytes": 12038144
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24342528,
+          "privateBytes": 7852032
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 276860928,
+          "privateBytes": 207065088
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 91123712,
+          "privateBytes": 56508416
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 315,
+      "workingSetMiB": 694.35546875,
+      "privateMiB": 636.76953125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64798720,
+          "privateBytes": 13787136
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123285504,
+          "privateBytes": 37806080
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16732160,
+          "privateBytes": 3252224
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15794176,
+          "privateBytes": 2465792
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 108638208,
+          "privateBytes": 321351680
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44257280,
+          "privateBytes": 12136448
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24268800,
+          "privateBytes": 7811072
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 234516480,
+          "privateBytes": 206798848
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 95793152,
+          "privateBytes": 62291968
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 376,
+      "workingSetMiB": 724.13671875,
+      "privateMiB": 616.11328125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64790528,
+          "privateBytes": 13762560
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123699200,
+          "privateBytes": 38137856
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16683008,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15925248,
+          "privateBytes": 2465792
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111226880,
+          "privateBytes": 298139648
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44191744,
+          "privateBytes": 12001280
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24256512,
+          "privateBytes": 7712768
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 262647808,
+          "privateBytes": 209035264
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 95891456,
+          "privateBytes": 61640704
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 439,
+      "workingSetMiB": 728.09375,
+      "privateMiB": 637.87109375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64737280,
+          "privateBytes": 13664256
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123260928,
+          "privateBytes": 37654528
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16683008,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15912960,
+          "privateBytes": 2428928
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111693824,
+          "privateBytes": 316133376
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44134400,
+          "privateBytes": 11907072
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24256512,
+          "privateBytes": 7712768
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 257953792,
+          "privateBytes": 205537280
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 104828928,
+          "privateBytes": 70672384
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 501,
+      "workingSetMiB": 723.09765625,
+      "privateMiB": 633.515625,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64716800,
+          "privateBytes": 13627392
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123588608,
+          "privateBytes": 37928960
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16687104,
+          "privateBytes": 3149824
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15912960,
+          "privateBytes": 2428928
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111550464,
+          "privateBytes": 315723776
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44134400,
+          "privateBytes": 11907072
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24256512,
+          "privateBytes": 7712768
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 256720896,
+          "privateBytes": 205357056
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 100655104,
+          "privateBytes": 66453504
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 564,
+      "workingSetMiB": 717.79296875,
+      "privateMiB": 631.9375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64782336,
+          "privateBytes": 13705216
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123351040,
+          "privateBytes": 37744640
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16740352,
+          "privateBytes": 3239936
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15937536,
+          "privateBytes": 2465792
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111271936,
+          "privateBytes": 318476288
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44179456,
+          "privateBytes": 12001280
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24301568,
+          "privateBytes": 7806976
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 257421312,
+          "privateBytes": 206532608
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 94674944,
+          "privateBytes": 60661760
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 627,
+      "workingSetMiB": 724.25,
+      "privateMiB": 638.67578125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64794624,
+          "privateBytes": 13688832
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 123478016,
+          "privateBytes": 37621760
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16699392,
+          "privateBytes": 3149824
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15921152,
+          "privateBytes": 2424832
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 110104576,
+          "privateBytes": 318251008
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44138496,
+          "privateBytes": 11911168
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24276992,
+          "privateBytes": 7757824
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 256450560,
+          "privateBytes": 205422592
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 103567360,
+          "privateBytes": 69472256
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 690,
+      "workingSetMiB": 725.1015625,
+      "privateMiB": 651.73046875,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64786432,
+          "privateBytes": 13656064
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 125313024,
+          "privateBytes": 39276544
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15921152,
+          "privateBytes": 2424832
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 113250304,
+          "privateBytes": 335396864
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44134400,
+          "privateBytes": 11907072
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24256512,
+          "privateBytes": 7712768
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 258826240,
+          "privateBytes": 207003648
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 97140736,
+          "privateBytes": 62865408
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 753,
+      "workingSetMiB": 679.3671875,
+      "privateMiB": 576.5625,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64770048,
+          "privateBytes": 13623296
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 124788736,
+          "privateBytes": 38019072
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16699392,
+          "privateBytes": 3149824
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15921152,
+          "privateBytes": 2424832
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111628288,
+          "privateBytes": 319504384
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44134400,
+          "privateBytes": 11907072
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24289280,
+          "privateBytes": 7712768
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 204734464,
+          "privateBytes": 137191424
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 105402368,
+          "privateBytes": 71036928
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 816,
+      "workingSetMiB": 693.6953125,
+      "privateMiB": 597.06640625,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 64770048,
+          "privateBytes": 13623296
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 125149184,
+          "privateBytes": 38055936
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15921152,
+          "privateBytes": 2424832
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 109223936,
+          "privateBytes": 324198400
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44605440,
+          "privateBytes": 11976704
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24944640,
+          "privateBytes": 7831552
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 226795520,
+          "privateBytes": 160215040
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 99287040,
+          "privateBytes": 64598016
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 879,
+      "workingSetMiB": 698.93359375,
+      "privateMiB": 608.34375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56586240,
+          "privateBytes": 13336576
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 124604416,
+          "privateBytes": 37494784
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 15921152,
+          "privateBytes": 2424832
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111288320,
+          "privateBytes": 324202496
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44609536,
+          "privateBytes": 11980800
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24911872,
+          "privateBytes": 7798784
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 230141952,
+          "privateBytes": 164003840
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 108126208,
+          "privateBytes": 73506816
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 942,
+      "workingSetMiB": 708.07421875,
+      "privateMiB": 599.95703125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56602624,
+          "privateBytes": 13369344
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 138301440,
+          "privateBytes": 41639936
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18206720,
+          "privateBytes": 2605056
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 110891008,
+          "privateBytes": 316801024
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44605440,
+          "privateBytes": 11976704
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24911872,
+          "privateBytes": 7798784
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 229543936,
+          "privateBytes": 163672064
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 102711296,
+          "privateBytes": 68091904
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1005,
+      "workingSetMiB": 702.72265625,
+      "privateMiB": 601.0390625,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56582144,
+          "privateBytes": 13336576
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 136990720,
+          "privateBytes": 40239104
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16699392,
+          "privateBytes": 3149824
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18194432,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 112320512,
+          "privateBytes": 325238784
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44609536,
+          "privateBytes": 11980800
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24911872,
+          "privateBytes": 7798784
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 228593664,
+          "privateBytes": 162205696
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 97955840,
+          "privateBytes": 63717376
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1068,
+      "workingSetMiB": 710.90625,
+      "privateMiB": 613.21484375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56582144,
+          "privateBytes": 13336576
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 136765440,
+          "privateBytes": 40062976
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18194432,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111480832,
+          "privateBytes": 328032256
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44605440,
+          "privateBytes": 11976704
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24911872,
+          "privateBytes": 7798784
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 230133760,
+          "privateBytes": 164208640
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 106070016,
+          "privateBytes": 71872512
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1131,
+      "workingSetMiB": 702.1953125,
+      "privateMiB": 615.77734375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56582144,
+          "privateBytes": 13336576
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 136552448,
+          "privateBytes": 39776256
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18194432,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 109871104,
+          "privateBytes": 338608128
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44605440,
+          "privateBytes": 11976704
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24915968,
+          "privateBytes": 7798784
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 228868096,
+          "privateBytes": 162881536
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 100020224,
+          "privateBytes": 65597440
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1194,
+      "workingSetMiB": 712.234375,
+      "privateMiB": 604.2734375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56582144,
+          "privateBytes": 13332480
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 137093120,
+          "privateBytes": 40251392
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18251776,
+          "privateBytes": 2646016
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 112021504,
+          "privateBytes": 318476288
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44605440,
+          "privateBytes": 11976704
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24920064,
+          "privateBytes": 7802880
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 228540416,
+          "privateBytes": 162217984
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 108122112,
+          "privateBytes": 73777152
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1257,
+      "workingSetMiB": 708.30078125,
+      "privateMiB": 619.96875,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56565760,
+          "privateBytes": 13303808
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 137064448,
+          "privateBytes": 40185856
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18206720,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111501312,
+          "privateBytes": 339456000
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44605440,
+          "privateBytes": 11976704
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24924160,
+          "privateBytes": 7802880
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 231313408,
+          "privateBytes": 164724736
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 101830656,
+          "privateBytes": 66920448
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1320,
+      "workingSetMiB": 692.28515625,
+      "privateMiB": 600.41796875,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56561664,
+          "privateBytes": 13303808
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 136671232,
+          "privateBytes": 39899136
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3149824
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18194432,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 110374912,
+          "privateBytes": 325345280
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44593152,
+          "privateBytes": 11976704
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24915968,
+          "privateBytes": 7802880
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 223903744,
+          "privateBytes": 163708928
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 94003200,
+          "privateBytes": 61829120
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1383,
+      "workingSetMiB": 702.14453125,
+      "privateMiB": 607.859375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56561664,
+          "privateBytes": 13303808
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 136605696,
+          "privateBytes": 39804928
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3149824
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18194432,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111579136,
+          "privateBytes": 326672384
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44584960,
+          "privateBytes": 11968512
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24915968,
+          "privateBytes": 7802880
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 225226752,
+          "privateBytes": 162672640
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 101888000,
+          "privateBytes": 69443584
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1446,
+      "workingSetMiB": 701.6953125,
+      "privateMiB": 615.125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56561664,
+          "privateBytes": 13303808
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 136900608,
+          "privateBytes": 39993344
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16691200,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18194432,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 110952448,
+          "privateBytes": 336797696
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44584960,
+          "privateBytes": 11968512
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24915968,
+          "privateBytes": 7802880
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 227532800,
+          "privateBytes": 164323328
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 99446784,
+          "privateBytes": 65101824
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1509,
+      "workingSetMiB": 707.95703125,
+      "privateMiB": 614.3515625,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56582144,
+          "privateBytes": 13332480
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 136679424,
+          "privateBytes": 39919616
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16691200,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18235392,
+          "privateBytes": 2641920
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 110858240,
+          "privateBytes": 329342976
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44589056,
+          "privateBytes": 11972608
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24915968,
+          "privateBytes": 7802880
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 226013184,
+          "privateBytes": 162779136
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 107782144,
+          "privateBytes": 73256960
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1572,
+      "workingSetMiB": 700.10546875,
+      "privateMiB": 616.0234375,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56582144,
+          "privateBytes": 13332480
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 136691712,
+          "privateBytes": 39911424
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16699392,
+          "privateBytes": 3149824
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18235392,
+          "privateBytes": 2641920
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 110256128,
+          "privateBytes": 338305024
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44584960,
+          "privateBytes": 11968512
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24915968,
+          "privateBytes": 7802880
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 224759808,
+          "privateBytes": 161886208
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 101388288,
+          "privateBytes": 66949120
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1635,
+      "workingSetMiB": 702.66796875,
+      "privateMiB": 607.20703125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56565760,
+          "privateBytes": 13303808
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 138366976,
+          "privateBytes": 41439232
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16699392,
+          "privateBytes": 3149824
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18194432,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 112635904,
+          "privateBytes": 329682944
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44589056,
+          "privateBytes": 11972608
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24920064,
+          "privateBytes": 7806976
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 228724736,
+          "privateBytes": 165384192
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 96104448,
+          "privateBytes": 61394944
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1698,
+      "workingSetMiB": 709.44140625,
+      "privateMiB": 614.4921875,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56565760,
+          "privateBytes": 13303808
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 137515008,
+          "privateBytes": 40665088
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18194432,
+          "privateBytes": 2568192
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 113491968,
+          "privateBytes": 331345920
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44584960,
+          "privateBytes": 11968512
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24920064,
+          "privateBytes": 7806976
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 228192256,
+          "privateBytes": 164450304
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 103743488,
+          "privateBytes": 69087232
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1759,
+      "workingSetMiB": 703.31640625,
+      "privateMiB": 610.20703125,
+      "processes": [
+        {
+          "Id": 15012,
+          "ProcessName": "lumen",
+          "workingSet": 56655872,
+          "privateBytes": 13385728
+        },
+        {
+          "Id": 3920,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 137089024,
+          "privateBytes": 40210432
+        },
+        {
+          "Id": 15380,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 16695296,
+          "privateBytes": 3145728
+        },
+        {
+          "Id": 26600,
+          "ProcessName": "conhost",
+          "workingSet": 18214912,
+          "privateBytes": 2605056
+        },
+        {
+          "Id": 19092,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 111525888,
+          "privateBytes": 332238848
+        },
+        {
+          "Id": 18440,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 44589056,
+          "privateBytes": 11972608
+        },
+        {
+          "Id": 29600,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 24920064,
+          "privateBytes": 7806976
+        },
+        {
+          "Id": 25992,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 230105088,
+          "privateBytes": 165511168
+        },
+        {
+          "Id": 28044,
+          "ProcessName": "msedgewebview2",
+          "workingSet": 97685504,
+          "privateBytes": 62971904
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "dpr": 1.25,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028E1) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "origin": "http://tauri.localhost",
+    "quality": "standard"
+  },
+  "final": {
+    "resources": {
+      "Buffer": 11,
+      "Texture": 0,
+      "Framebuffer": 0,
+      "Renderbuffer": 0,
+      "Program": 3,
+      "Shader": 0,
+      "VertexArray": 7
+    },
+    "draws": 490220,
+    "frames": 86922,
+    "errors": []
+  },
+  "driverLog": ""
+}

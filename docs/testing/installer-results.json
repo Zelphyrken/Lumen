@@ -1,0 +1,9 @@
+﻿{
+    "cleanMachineWithoutWebView2Tested":  false,
+    "runtimeAlreadyPresent":  true,
+    "registryEntryRemoved":  true,
+    "installedExecutable":  "D:\\Project Code\\Lumen\\test-results\\installer-024318b55f524f2ea9aa3241f4308037\\lumen.exe",
+    "nativeSmokeExitCode":  0,
+    "installerExitCode":  0,
+    "executableRemoved":  true
+}

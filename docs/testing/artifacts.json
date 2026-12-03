@@ -1,0 +1,18 @@
+﻿{
+    "date":  "2026-12-03",
+    "platform":  "Windows x86_64",
+    "version":  "0.1.0",
+    "artifacts":  [
+                      {
+                          "path":  "src-tauri/target/release/lumen.exe",
+                          "sha256":  "4b458fec001e1f35f58d5c9e42fd21b8d7a6f3ba8623f4a5333180766c8c1a02",
+                          "bytes":  6147584
+                      },
+                      {
+                          "path":  "src-tauri/target/release/bundle/nsis/Lumen_0.1.0_x64-setup.exe",
+                          "sha256":  "5a05c2d89b85a0cfab02eed29aa6fb778e2a26c1479001d83bee48b5660ce2f3",
+                          "bytes":  301139310
+                      }
+                  ],
+    "note":  "Unsigned local build; NSIS bundles the offline WebView2 installer. See verification.md for evidence and remaining acceptance work."
+}
